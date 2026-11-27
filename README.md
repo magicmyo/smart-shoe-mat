@@ -2,6 +2,12 @@
 
 Smart Shoe Mat System is a Raspberry Pi–based IoT prototype that checks for wet footwear at an entrance. It uses pressure to detect when shoes are on the mat, then checks the rain and moisture sensors. An RGB LED, buzzer, and spoken prompts give immediate feedback, while AWS records events for monitoring.
 
+## Prototype photos
+
+| Assembled prototype | Open enclosure | Side view |
+| --- | --- | --- |
+| <img src="docs/images/prototype-enclosure.jpg" alt="Closed prototype enclosure with a speaker and shoes on the mat" width="240"> | <img src="docs/images/prototype-electronics.jpg" alt="Overhead view of the open enclosure with a Raspberry Pi, breadboard, wiring, and sensors" width="240"> | <img src="docs/images/prototype-side-view.jpg" alt="Side view showing the open enclosure, sensor placement, and speaker beside the shoes" width="240"> |
+
 ## System architecture
 
 ![Smart Shoe Mat architecture showing the Raspberry Pi, AWS cloud services, Grafana, and desktop and mobile clients](docs/images/system-architecture.png)
